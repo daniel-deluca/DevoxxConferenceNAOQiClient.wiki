@@ -1,6 +1,11 @@
 # Welcome to the DevoxxConferenceNAOQiClient wiki!
 This application aims to provide a NAOQi java based client version of Devoxx CFP and Voting Services.
+
 The NAOQi (java SDK) is used to develop application to be run on Aldebaran Robots such as NAO and Pepper.
+
+CFP Application code : https://github.com/nicmarti/cfp-devoxx
+
+
 ## Behaviours
 Main behaviours already implemented of the robot are: 
 
