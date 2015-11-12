@@ -12,4 +12,5 @@ Main behaviours already implemented of the robot are:
 
 ## Future Behaviours:
 1. Registration
+
 The robot reads the eTicket and register the participant.
